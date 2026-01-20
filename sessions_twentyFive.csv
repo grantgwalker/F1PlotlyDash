@@ -1,0 +1,123 @@
+circuit_key,circuit_short_name,country_code,country_key,country_name,date_end,date_start,gmt_offset,location,meeting_key,session_key,session_name,session_type,year
+63,Sakhir,BRN,36,Bahrain,2025-02-26 16:00:00+00:00,2025-02-26 07:00:00+00:00,03:00:00,Sakhir,1253,9683,Day 1,Practice,2025
+63,Sakhir,BRN,36,Bahrain,2025-02-27 16:00:00+00:00,2025-02-27 07:00:00+00:00,03:00:00,Sakhir,1253,9684,Day 2,Practice,2025
+63,Sakhir,BRN,36,Bahrain,2025-02-28 16:00:00+00:00,2025-02-28 07:00:00+00:00,03:00:00,Sakhir,1253,9685,Day 3,Practice,2025
+10,Melbourne,AUS,5,Australia,2025-03-14 02:30:00+00:00,2025-03-14 01:30:00+00:00,11:00:00,Melbourne,1254,9686,Practice 1,Practice,2025
+10,Melbourne,AUS,5,Australia,2025-03-14 06:00:00+00:00,2025-03-14 05:00:00+00:00,11:00:00,Melbourne,1254,9687,Practice 2,Practice,2025
+10,Melbourne,AUS,5,Australia,2025-03-15 02:30:00+00:00,2025-03-15 01:30:00+00:00,11:00:00,Melbourne,1254,9688,Practice 3,Practice,2025
+10,Melbourne,AUS,5,Australia,2025-03-15 06:00:00+00:00,2025-03-15 05:00:00+00:00,11:00:00,Melbourne,1254,9689,Qualifying,Qualifying,2025
+10,Melbourne,AUS,5,Australia,2025-03-16 06:00:00+00:00,2025-03-16 04:00:00+00:00,11:00:00,Melbourne,1254,9693,Race,Race,2025
+49,Shanghai,CHN,53,China,2025-03-21 04:30:00+00:00,2025-03-21 03:30:00+00:00,08:00:00,Shanghai,1255,9988,Practice 1,Practice,2025
+49,Shanghai,CHN,53,China,2025-03-21 08:14:00+00:00,2025-03-21 07:30:00+00:00,08:00:00,Shanghai,1255,9989,Sprint Qualifying,Sprint Shootout,2025
+49,Shanghai,CHN,53,China,2025-03-22 04:00:00+00:00,2025-03-22 03:00:00+00:00,08:00:00,Shanghai,1255,9993,Sprint,Sprint Qualifying,2025
+49,Shanghai,CHN,53,China,2025-03-22 08:00:00+00:00,2025-03-22 07:00:00+00:00,08:00:00,Shanghai,1255,9994,Qualifying,Qualifying,2025
+49,Shanghai,CHN,53,China,2025-03-23 09:00:00+00:00,2025-03-23 07:00:00+00:00,08:00:00,Shanghai,1255,9998,Race,Race,2025
+46,Suzuka,JPN,4,Japan,2025-04-04 03:30:00+00:00,2025-04-04 02:30:00+00:00,09:00:00,Suzuka,1256,9999,Practice 1,Practice,2025
+46,Suzuka,JPN,4,Japan,2025-04-04 07:00:00+00:00,2025-04-04 06:00:00+00:00,09:00:00,Suzuka,1256,10000,Practice 2,Practice,2025
+46,Suzuka,JPN,4,Japan,2025-04-05 03:30:00+00:00,2025-04-05 02:30:00+00:00,09:00:00,Suzuka,1256,10001,Practice 3,Practice,2025
+46,Suzuka,JPN,4,Japan,2025-04-05 07:00:00+00:00,2025-04-05 06:00:00+00:00,09:00:00,Suzuka,1256,10002,Qualifying,Qualifying,2025
+46,Suzuka,JPN,4,Japan,2025-04-06 07:00:00+00:00,2025-04-06 05:00:00+00:00,09:00:00,Suzuka,1256,10006,Race,Race,2025
+63,Sakhir,BRN,36,Bahrain,2025-04-11 12:30:00+00:00,2025-04-11 11:30:00+00:00,03:00:00,Sakhir,1257,10007,Practice 1,Practice,2025
+63,Sakhir,BRN,36,Bahrain,2025-04-11 16:00:00+00:00,2025-04-11 15:00:00+00:00,03:00:00,Sakhir,1257,10008,Practice 2,Practice,2025
+63,Sakhir,BRN,36,Bahrain,2025-04-12 13:30:00+00:00,2025-04-12 12:30:00+00:00,03:00:00,Sakhir,1257,10009,Practice 3,Practice,2025
+63,Sakhir,BRN,36,Bahrain,2025-04-12 17:00:00+00:00,2025-04-12 16:00:00+00:00,03:00:00,Sakhir,1257,10010,Qualifying,Qualifying,2025
+63,Sakhir,BRN,36,Bahrain,2025-04-13 17:00:00+00:00,2025-04-13 15:00:00+00:00,03:00:00,Sakhir,1257,10014,Race,Race,2025
+149,Jeddah,KSA,153,Saudi Arabia,2025-04-18 14:30:00+00:00,2025-04-18 13:30:00+00:00,03:00:00,Jeddah,1258,10015,Practice 1,Practice,2025
+149,Jeddah,KSA,153,Saudi Arabia,2025-04-18 18:00:00+00:00,2025-04-18 17:00:00+00:00,03:00:00,Jeddah,1258,10016,Practice 2,Practice,2025
+149,Jeddah,KSA,153,Saudi Arabia,2025-04-19 14:30:00+00:00,2025-04-19 13:30:00+00:00,03:00:00,Jeddah,1258,10017,Practice 3,Practice,2025
+149,Jeddah,KSA,153,Saudi Arabia,2025-04-19 18:00:00+00:00,2025-04-19 17:00:00+00:00,03:00:00,Jeddah,1258,10018,Qualifying,Qualifying,2025
+149,Jeddah,KSA,153,Saudi Arabia,2025-04-20 19:00:00+00:00,2025-04-20 17:00:00+00:00,03:00:00,Jeddah,1258,10022,Race,Race,2025
+151,Miami,USA,19,United States,2025-05-02 17:30:00+00:00,2025-05-02 16:30:00+00:00,-04:00:00,Miami Gardens,1259,10023,Practice 1,Practice,2025
+151,Miami,USA,19,United States,2025-05-02 21:14:00+00:00,2025-05-02 20:30:00+00:00,-04:00:00,Miami Gardens,1259,10024,Sprint Qualifying,Sprint Shootout,2025
+151,Miami,USA,19,United States,2025-05-03 16:30:00+00:00,2025-05-03 16:00:00+00:00,-04:00:00,Miami Gardens,1259,10028,Sprint,Sprint Qualifying,2025
+151,Miami,USA,19,United States,2025-05-03 21:00:00+00:00,2025-05-03 20:00:00+00:00,-04:00:00,Miami Gardens,1259,10029,Qualifying,Qualifying,2025
+151,Miami,USA,19,United States,2025-05-04 22:00:00+00:00,2025-05-04 20:00:00+00:00,-04:00:00,Miami Gardens,1259,10033,Race,Race,2025
+6,Imola,ITA,13,Italy,2025-05-16 12:30:00+00:00,2025-05-16 11:30:00+00:00,02:00:00,Imola,1260,9980,Practice 1,Practice,2025
+6,Imola,ITA,13,Italy,2025-05-16 16:00:00+00:00,2025-05-16 15:00:00+00:00,02:00:00,Imola,1260,9981,Practice 2,Practice,2025
+6,Imola,ITA,13,Italy,2025-05-17 11:30:00+00:00,2025-05-17 10:30:00+00:00,02:00:00,Imola,1260,9982,Practice 3,Practice,2025
+6,Imola,ITA,13,Italy,2025-05-17 15:00:00+00:00,2025-05-17 14:00:00+00:00,02:00:00,Imola,1260,9983,Qualifying,Qualifying,2025
+6,Imola,ITA,13,Italy,2025-05-18 15:00:00+00:00,2025-05-18 13:00:00+00:00,02:00:00,Imola,1260,9987,Race,Race,2025
+22,Monte Carlo,MON,114,Monaco,2025-05-23 12:30:00+00:00,2025-05-23 11:30:00+00:00,02:00:00,Monaco,1261,9972,Practice 1,Practice,2025
+22,Monte Carlo,MON,114,Monaco,2025-05-23 16:00:00+00:00,2025-05-23 15:00:00+00:00,02:00:00,Monaco,1261,9973,Practice 2,Practice,2025
+22,Monte Carlo,MON,114,Monaco,2025-05-24 11:30:00+00:00,2025-05-24 10:30:00+00:00,02:00:00,Monaco,1261,9974,Practice 3,Practice,2025
+22,Monte Carlo,MON,114,Monaco,2025-05-24 15:00:00+00:00,2025-05-24 14:00:00+00:00,02:00:00,Monaco,1261,9975,Qualifying,Qualifying,2025
+22,Monte Carlo,MON,114,Monaco,2025-05-25 15:00:00+00:00,2025-05-25 13:00:00+00:00,02:00:00,Monaco,1261,9979,Race,Race,2025
+15,Catalunya,ESP,1,Spain,2025-05-30 12:30:00+00:00,2025-05-30 11:30:00+00:00,02:00:00,Barcelona,1262,9964,Practice 1,Practice,2025
+15,Catalunya,ESP,1,Spain,2025-05-30 16:00:00+00:00,2025-05-30 15:00:00+00:00,02:00:00,Barcelona,1262,9965,Practice 2,Practice,2025
+15,Catalunya,ESP,1,Spain,2025-05-31 11:30:00+00:00,2025-05-31 10:30:00+00:00,02:00:00,Barcelona,1262,9966,Practice 3,Practice,2025
+15,Catalunya,ESP,1,Spain,2025-05-31 15:00:00+00:00,2025-05-31 14:00:00+00:00,02:00:00,Barcelona,1262,9967,Qualifying,Qualifying,2025
+15,Catalunya,ESP,1,Spain,2025-06-01 15:00:00+00:00,2025-06-01 13:00:00+00:00,02:00:00,Barcelona,1262,9971,Race,Race,2025
+23,Montreal,CAN,46,Canada,2025-06-13 18:30:00+00:00,2025-06-13 17:30:00+00:00,-04:00:00,Montréal,1263,9956,Practice 1,Practice,2025
+23,Montreal,CAN,46,Canada,2025-06-13 22:00:00+00:00,2025-06-13 21:00:00+00:00,-04:00:00,Montréal,1263,9957,Practice 2,Practice,2025
+23,Montreal,CAN,46,Canada,2025-06-14 17:30:00+00:00,2025-06-14 16:30:00+00:00,-04:00:00,Montréal,1263,9958,Practice 3,Practice,2025
+23,Montreal,CAN,46,Canada,2025-06-14 21:00:00+00:00,2025-06-14 20:00:00+00:00,-04:00:00,Montréal,1263,9959,Qualifying,Qualifying,2025
+23,Montreal,CAN,46,Canada,2025-06-15 20:00:00+00:00,2025-06-15 18:00:00+00:00,-04:00:00,Montréal,1263,9963,Race,Race,2025
+19,Spielberg,AUT,17,Austria,2025-06-27 12:30:00+00:00,2025-06-27 11:30:00+00:00,02:00:00,Spielberg,1264,9948,Practice 1,Practice,2025
+19,Spielberg,AUT,17,Austria,2025-06-27 16:00:00+00:00,2025-06-27 15:00:00+00:00,02:00:00,Spielberg,1264,9949,Practice 2,Practice,2025
+19,Spielberg,AUT,17,Austria,2025-06-28 11:30:00+00:00,2025-06-28 10:30:00+00:00,02:00:00,Spielberg,1264,9950,Practice 3,Practice,2025
+19,Spielberg,AUT,17,Austria,2025-06-28 15:00:00+00:00,2025-06-28 14:00:00+00:00,02:00:00,Spielberg,1264,9951,Qualifying,Qualifying,2025
+19,Spielberg,AUT,17,Austria,2025-06-29 15:00:00+00:00,2025-06-29 13:00:00+00:00,02:00:00,Spielberg,1264,9955,Race,Race,2025
+2,Silverstone,GBR,2,United Kingdom,2025-07-04 12:30:00+00:00,2025-07-04 11:30:00+00:00,01:00:00,Silverstone,1277,9940,Practice 1,Practice,2025
+2,Silverstone,GBR,2,United Kingdom,2025-07-04 16:00:00+00:00,2025-07-04 15:00:00+00:00,01:00:00,Silverstone,1277,9941,Practice 2,Practice,2025
+2,Silverstone,GBR,2,United Kingdom,2025-07-05 11:30:00+00:00,2025-07-05 10:30:00+00:00,01:00:00,Silverstone,1277,9942,Practice 3,Practice,2025
+2,Silverstone,GBR,2,United Kingdom,2025-07-05 15:00:00+00:00,2025-07-05 14:00:00+00:00,01:00:00,Silverstone,1277,9943,Qualifying,Qualifying,2025
+2,Silverstone,GBR,2,United Kingdom,2025-07-06 16:00:00+00:00,2025-07-06 14:00:00+00:00,01:00:00,Silverstone,1277,9947,Race,Race,2025
+7,Spa-Francorchamps,BEL,16,Belgium,2025-07-25 11:30:00+00:00,2025-07-25 10:30:00+00:00,02:00:00,Spa-Francorchamps,1265,9929,Practice 1,Practice,2025
+7,Spa-Francorchamps,BEL,16,Belgium,2025-07-25 15:14:00+00:00,2025-07-25 14:30:00+00:00,02:00:00,Spa-Francorchamps,1265,9930,Sprint Qualifying,Sprint Shootout,2025
+7,Spa-Francorchamps,BEL,16,Belgium,2025-07-26 10:30:00+00:00,2025-07-26 10:00:00+00:00,02:00:00,Spa-Francorchamps,1265,9934,Sprint,Sprint Qualifying,2025
+7,Spa-Francorchamps,BEL,16,Belgium,2025-07-26 15:00:00+00:00,2025-07-26 14:00:00+00:00,02:00:00,Spa-Francorchamps,1265,9935,Qualifying,Qualifying,2025
+7,Spa-Francorchamps,BEL,16,Belgium,2025-07-27 15:00:00+00:00,2025-07-27 13:00:00+00:00,02:00:00,Spa-Francorchamps,1265,9939,Race,Race,2025
+4,Hungaroring,HUN,14,Hungary,2025-08-01 12:30:00+00:00,2025-08-01 11:30:00+00:00,02:00:00,Budapest,1266,9921,Practice 1,Practice,2025
+4,Hungaroring,HUN,14,Hungary,2025-08-01 16:00:00+00:00,2025-08-01 15:00:00+00:00,02:00:00,Budapest,1266,9922,Practice 2,Practice,2025
+4,Hungaroring,HUN,14,Hungary,2025-08-02 11:30:00+00:00,2025-08-02 10:30:00+00:00,02:00:00,Budapest,1266,9923,Practice 3,Practice,2025
+4,Hungaroring,HUN,14,Hungary,2025-08-02 15:00:00+00:00,2025-08-02 14:00:00+00:00,02:00:00,Budapest,1266,9924,Qualifying,Qualifying,2025
+4,Hungaroring,HUN,14,Hungary,2025-08-03 15:00:00+00:00,2025-08-03 13:00:00+00:00,02:00:00,Budapest,1266,9928,Race,Race,2025
+55,Zandvoort,NED,133,Netherlands,2025-08-29 11:30:00+00:00,2025-08-29 10:30:00+00:00,02:00:00,Zandvoort,1267,9913,Practice 1,Practice,2025
+55,Zandvoort,NED,133,Netherlands,2025-08-29 15:00:00+00:00,2025-08-29 14:00:00+00:00,02:00:00,Zandvoort,1267,9914,Practice 2,Practice,2025
+55,Zandvoort,NED,133,Netherlands,2025-08-30 10:30:00+00:00,2025-08-30 09:30:00+00:00,02:00:00,Zandvoort,1267,9915,Practice 3,Practice,2025
+55,Zandvoort,NED,133,Netherlands,2025-08-30 14:00:00+00:00,2025-08-30 13:00:00+00:00,02:00:00,Zandvoort,1267,9916,Qualifying,Qualifying,2025
+55,Zandvoort,NED,133,Netherlands,2025-08-31 15:00:00+00:00,2025-08-31 13:00:00+00:00,02:00:00,Zandvoort,1267,9920,Race,Race,2025
+39,Monza,ITA,13,Italy,2025-09-05 12:30:00+00:00,2025-09-05 11:30:00+00:00,02:00:00,Monza,1268,9905,Practice 1,Practice,2025
+39,Monza,ITA,13,Italy,2025-09-05 16:00:00+00:00,2025-09-05 15:00:00+00:00,02:00:00,Monza,1268,9906,Practice 2,Practice,2025
+39,Monza,ITA,13,Italy,2025-09-06 11:30:00+00:00,2025-09-06 10:30:00+00:00,02:00:00,Monza,1268,9907,Practice 3,Practice,2025
+39,Monza,ITA,13,Italy,2025-09-06 15:00:00+00:00,2025-09-06 14:00:00+00:00,02:00:00,Monza,1268,9908,Qualifying,Qualifying,2025
+39,Monza,ITA,13,Italy,2025-09-07 15:00:00+00:00,2025-09-07 13:00:00+00:00,02:00:00,Monza,1268,9912,Race,Race,2025
+144,Baku,AZE,30,Azerbaijan,2025-09-19 09:30:00+00:00,2025-09-19 08:30:00+00:00,04:00:00,Baku,1269,9897,Practice 1,Practice,2025
+144,Baku,AZE,30,Azerbaijan,2025-09-19 13:00:00+00:00,2025-09-19 12:00:00+00:00,04:00:00,Baku,1269,9898,Practice 2,Practice,2025
+144,Baku,AZE,30,Azerbaijan,2025-09-20 09:30:00+00:00,2025-09-20 08:30:00+00:00,04:00:00,Baku,1269,9899,Practice 3,Practice,2025
+144,Baku,AZE,30,Azerbaijan,2025-09-20 13:00:00+00:00,2025-09-20 12:00:00+00:00,04:00:00,Baku,1269,9900,Qualifying,Qualifying,2025
+144,Baku,AZE,30,Azerbaijan,2025-09-21 13:00:00+00:00,2025-09-21 11:00:00+00:00,04:00:00,Baku,1269,9904,Race,Race,2025
+61,Singapore,SGP,157,Singapore,2025-10-03 10:30:00+00:00,2025-10-03 09:30:00+00:00,08:00:00,Marina Bay,1270,9889,Practice 1,Practice,2025
+61,Singapore,SGP,157,Singapore,2025-10-03 14:00:00+00:00,2025-10-03 13:00:00+00:00,08:00:00,Marina Bay,1270,9890,Practice 2,Practice,2025
+61,Singapore,SGP,157,Singapore,2025-10-04 10:30:00+00:00,2025-10-04 09:30:00+00:00,08:00:00,Marina Bay,1270,9891,Practice 3,Practice,2025
+61,Singapore,SGP,157,Singapore,2025-10-04 14:00:00+00:00,2025-10-04 13:00:00+00:00,08:00:00,Marina Bay,1270,9892,Qualifying,Qualifying,2025
+61,Singapore,SGP,157,Singapore,2025-10-05 14:00:00+00:00,2025-10-05 12:00:00+00:00,08:00:00,Marina Bay,1270,9896,Race,Race,2025
+9,Austin,USA,19,United States,2025-10-17 18:30:00+00:00,2025-10-17 17:30:00+00:00,-05:00:00,Austin,1271,9878,Practice 1,Practice,2025
+9,Austin,USA,19,United States,2025-10-17 22:14:00+00:00,2025-10-17 21:30:00+00:00,-05:00:00,Austin,1271,9879,Sprint Qualifying,Sprint Shootout,2025
+9,Austin,USA,19,United States,2025-10-18 17:30:00+00:00,2025-10-18 17:00:00+00:00,-05:00:00,Austin,1271,9883,Sprint,Sprint Qualifying,2025
+9,Austin,USA,19,United States,2025-10-18 22:00:00+00:00,2025-10-18 21:00:00+00:00,-05:00:00,Austin,1271,9884,Qualifying,Qualifying,2025
+9,Austin,USA,19,United States,2025-10-19 21:00:00+00:00,2025-10-19 19:00:00+00:00,-05:00:00,Austin,1271,9888,Race,Race,2025
+65,Mexico City,MEX,8,Mexico,2025-10-24 19:30:00+00:00,2025-10-24 18:30:00+00:00,-06:00:00,Mexico City,1272,9870,Practice 1,Practice,2025
+65,Mexico City,MEX,8,Mexico,2025-10-24 23:00:00+00:00,2025-10-24 22:00:00+00:00,-06:00:00,Mexico City,1272,9871,Practice 2,Practice,2025
+65,Mexico City,MEX,8,Mexico,2025-10-25 18:30:00+00:00,2025-10-25 17:30:00+00:00,-06:00:00,Mexico City,1272,9872,Practice 3,Practice,2025
+65,Mexico City,MEX,8,Mexico,2025-10-25 22:00:00+00:00,2025-10-25 21:00:00+00:00,-06:00:00,Mexico City,1272,9873,Qualifying,Qualifying,2025
+65,Mexico City,MEX,8,Mexico,2025-10-26 22:00:00+00:00,2025-10-26 20:00:00+00:00,-06:00:00,Mexico City,1272,9877,Race,Race,2025
+14,Interlagos,BRA,10,Brazil,2025-11-07 15:30:00+00:00,2025-11-07 14:30:00+00:00,-03:00:00,São Paulo,1273,9859,Practice 1,Practice,2025
+14,Interlagos,BRA,10,Brazil,2025-11-07 19:14:00+00:00,2025-11-07 18:30:00+00:00,-03:00:00,São Paulo,1273,9860,Sprint Qualifying,Sprint Shootout,2025
+14,Interlagos,BRA,10,Brazil,2025-11-08 15:00:00+00:00,2025-11-08 14:00:00+00:00,-03:00:00,São Paulo,1273,9864,Sprint,Sprint Qualifying,2025
+14,Interlagos,BRA,10,Brazil,2025-11-08 19:00:00+00:00,2025-11-08 18:00:00+00:00,-03:00:00,São Paulo,1273,9865,Qualifying,Qualifying,2025
+152,Las Vegas,USA,19,United States,2025-11-21 01:30:00+00:00,2025-11-21 00:30:00+00:00,-08:00:00,Las Vegas,1274,9851,Practice 1,Practice,2025
+152,Las Vegas,USA,19,United States,2025-11-21 05:00:00+00:00,2025-11-21 04:00:00+00:00,-08:00:00,Las Vegas,1274,9852,Practice 2,Practice,2025
+152,Las Vegas,USA,19,United States,2025-11-22 01:30:00+00:00,2025-11-22 00:30:00+00:00,-08:00:00,Las Vegas,1274,9853,Practice 3,Practice,2025
+152,Las Vegas,USA,19,United States,2025-11-22 05:00:00+00:00,2025-11-22 04:00:00+00:00,-08:00:00,Las Vegas,1274,9854,Qualifying,Qualifying,2025
+152,Las Vegas,USA,19,United States,2025-11-23 06:00:00+00:00,2025-11-23 04:00:00+00:00,-08:00:00,Las Vegas,1274,9858,Race,Race,2025
+150,Lusail,QAT,149,Qatar,2025-11-28 14:30:00+00:00,2025-11-28 13:30:00+00:00,03:00:00,Lusail,1275,9840,Practice 1,Practice,2025
+150,Lusail,QAT,149,Qatar,2025-11-28 18:14:00+00:00,2025-11-28 17:30:00+00:00,03:00:00,Lusail,1275,9841,Sprint Qualifying,Sprint Shootout,2025
+150,Lusail,QAT,149,Qatar,2025-11-29 15:00:00+00:00,2025-11-29 14:00:00+00:00,03:00:00,Lusail,1275,9845,Sprint,Sprint Qualifying,2025
+150,Lusail,QAT,149,Qatar,2025-11-29 19:00:00+00:00,2025-11-29 18:00:00+00:00,03:00:00,Lusail,1275,9846,Qualifying,Qualifying,2025
+150,Lusail,QAT,149,Qatar,2025-11-30 18:00:00+00:00,2025-11-30 16:00:00+00:00,03:00:00,Lusail,1275,9850,Race,Race,2025
+70,Yas Marina Circuit,UAE,21,United Arab Emirates,2025-12-05 10:30:00+00:00,2025-12-05 09:30:00+00:00,04:00:00,Yas Island,1276,9832,Practice 1,Practice,2025
+70,Yas Marina Circuit,UAE,21,United Arab Emirates,2025-12-05 14:00:00+00:00,2025-12-05 13:00:00+00:00,04:00:00,Yas Island,1276,9833,Practice 2,Practice,2025
+70,Yas Marina Circuit,UAE,21,United Arab Emirates,2025-12-06 11:30:00+00:00,2025-12-06 10:30:00+00:00,04:00:00,Yas Island,1276,9834,Practice 3,Practice,2025
+70,Yas Marina Circuit,UAE,21,United Arab Emirates,2025-12-06 15:00:00+00:00,2025-12-06 14:00:00+00:00,04:00:00,Yas Island,1276,9835,Qualifying,Qualifying,2025
+70,Yas Marina Circuit,UAE,21,United Arab Emirates,2025-12-07 15:00:00+00:00,2025-12-07 13:00:00+00:00,04:00:00,Yas Island,1276,9839,Race,Race,2025
